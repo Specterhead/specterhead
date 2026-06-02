@@ -15,9 +15,9 @@ Here are some ideas to get you started:
 
 <img align="right" src="https://user-images.githubusercontent.com/25724789/88815987-ecb17900-d189-11ea-879b-14b2a697267e.png" alt="jIvosComputer" width="15%" height="300%">
 
-### Hi there 👋 I'm Cole Hamiton,
+### Hi there 👋 I'm Cole,
 
-by day I work as a Senior product manager of Identity for a global software firm that specializes in online KYC.
+by day I work as a product manager of Identity for a global software firm that specializes in online KYC, payments and anti-fraud.
 At night I explore new ideas in data storage, file systems, organization methods, networking, automation and security.
 
 <blockquote align="center">Some Quick Info</blockquote>
