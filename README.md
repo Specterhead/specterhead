@@ -17,7 +17,7 @@ Here are some ideas to get you started:
 
 ### Hi there 👋 I'm Cole,
 
-by day I work as a product manager of Identity for a global software firm that specializes in online KYC, payments and anti-fraud.
+by day I work as a product manager of Identity for a global software firm that specializes in online payments.
 At night I explore new ideas in data storage, file systems, organization methods, networking, automation and security.
 
 <blockquote align="center">Some Quick Info</blockquote>
